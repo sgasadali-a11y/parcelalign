@@ -1,0 +1,8 @@
+{
+  "name": "Remix PlotAlign",
+  "description": "Effortlessly rotate and crop land plot images into perfectly aligned vertical layouts for clear boundary analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
